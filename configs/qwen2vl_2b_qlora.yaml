@@ -1,0 +1,50 @@
+# =====================================================================
+#  Конфиг обучения: QLoRA-дообучение Qwen2-VL-2B-Instruct
+#  на русских данных deepvk (GQA-ru + опц. LLaVA-Instruct-ru).
+#  Рассчитан на 1x GPU T4 (16 ГБ, Google Colab / Kaggle).
+# =====================================================================
+
+# --- Модель ---
+base_model: "Qwen/Qwen2-VL-2B-Instruct"
+output_dir: "outputs/qwen2vl-2b-ru-qlora"
+
+# --- Квантование (QLoRA, 4-bit NF4) ---
+load_in_4bit: true
+bnb_4bit_quant_type: "nf4"
+bnb_4bit_compute_dtype: "bfloat16"   # T4 не умеет bf16 в вычислениях -> код сам откатится на fp16
+bnb_4bit_use_double_quant: true
+
+# --- LoRA ---
+lora_r: 16
+lora_alpha: 32
+lora_dropout: 0.05
+# Целимся в проекции внимания и MLP языковой части. Vision-башню и merger не трогаем.
+lora_target_modules: ["q_proj", "k_proj", "v_proj", "o_proj", "gate_proj", "up_proj", "down_proj"]
+
+# --- Данные ---
+dataset: "deepvk/GQA-ru"
+train_part: "train"             # part для склейки instructions+images (train / testdev)
+max_train_samples: 20000        # для демонстрации; поставь -1 для всех 40k
+use_llava_instruct: false       # true -> добавить deepvk/LLaVA-Instruct-ru (нужны картинки COCO)
+answer_postprompt: "Ответь одним словом."
+
+# --- Обработка изображений (контроль памяти T4) ---
+image_max_pixels: 262144        # ~512x512, ограничивает число визуальных токенов
+image_min_pixels: 3136          # 56x56
+
+# --- Оптимизация ---
+num_train_epochs: 1
+per_device_train_batch_size: 2
+gradient_accumulation_steps: 8  # эффективный батч = 16
+learning_rate: 0.0001
+warmup_ratio: 0.03
+weight_decay: 0.0
+lr_scheduler_type: "cosine"
+max_grad_norm: 0.3
+max_seq_length: 1024
+gradient_checkpointing: true
+optim: "paged_adamw_8bit"
+logging_steps: 10
+save_steps: 500
+save_total_limit: 2
+seed: 42

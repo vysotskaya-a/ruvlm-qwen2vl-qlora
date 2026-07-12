@@ -1,0 +1,381 @@
+{
+  "summary": {
+    "benchmark": "MMBench-ru",
+    "metric": "Accuracy (ExactMatch по букве)",
+    "base_model": "Qwen/Qwen2-VL-2B-Instruct",
+    "adapter": "outputs/qwen2vl-2b-ru-qlora",
+    "n": 300,
+    "accuracy": 68.67,
+    "by_category": {
+      "action_recognition": 100.0,
+      "attribute_comparison": 66.67,
+      "attribute_recognition": 62.5,
+      "function_reasoning": 84.0,
+      "future_prediction": 4.0,
+      "identity_reasoning": 85.71,
+      "image_emotion": 83.33,
+      "image_quality": 64.52,
+      "image_scene": 100.0,
+      "image_topic": 94.74,
+      "nature_relation": 61.54,
+      "object_localization": 61.54,
+      "physical_property_reasoning": 60.38,
+      "physical_relation": 100.0,
+      "social_relation": 100.0,
+      "spatial_relationship": 100.0,
+      "structuralized_imagetext_understanding": 75.0
+    }
+  },
+  "records": [
+    {
+      "question": "Какая часть яблони может вырасти в новое дерево?",
+      "gold": "A",
+      "pred": "A",
+      "correct": true,
+      "category": "physical_property_reasoning"
+    },
+    {
+      "question": "Из какого материала сделана эта лопатка?",
+      "gold": "A",
+      "pred": "A",
+      "correct": true,
+      "category": "function_reasoning"
+    },
+    {
+      "question": "Это место многолюдное?",
+      "gold": "A",
+      "pred": "A",
+      "correct": true,
+      "category": "image_scene"
+    },
+    {
+      "question": "Какое изображение более красочное?",
+      "gold": "A",
+      "pred": "B",
+      "correct": false,
+      "category": "image_quality"
+    },
+    {
+      "question": "Какая картинка ярче?",
+      "gold": "A",
+      "pred": "B",
+      "correct": false,
+      "category": "image_quality"
+    },
+    {
+      "question": "Здесь много людей?",
+      "gold": "A",
+      "pred": "A",
+      "correct": true,
+      "category": "image_scene"
+    },
+    {
+      "question": "Какое изображение более яркое?",
+      "gold": "A",
+      "pred": "B",
+      "correct": false,
+      "category": "image_quality"
+    },
+    {
+      "question": "Которое изображение более яркое?",
+      "gold": "B",
+      "pred": "B",
+      "correct": true,
+      "category": "image_quality"
+    },
+    {
+      "question": "Какая картина более яркая?",
+      "gold": "A",
+      "pred": "B",
+      "correct": false,
+      "category": "image_quality"
+    },
+    {
+      "question": "Какое изображение более красочное?",
+      "gold": "B",
+      "pred": "B",
+      "correct": true,
+      "category": "image_quality"
+    },
+    {
+      "question": "Какое свойство является общим для этих двух объектов?",
+      "gold": "B",
+      "pred": "B",
+      "correct": true,
+      "category": "function_reasoning"
+    },
+    {
+      "question": "Какая картинка более красочная?",
+      "gold": "B",
+      "pred": "B",
+      "correct": true,
+      "category": "image_quality"
+    },
+    {
+      "question": "Какая картинка более яркая?",
+      "gold": "A",
+      "pred": "B",
+      "correct": false,
+      "category": "image_quality"
+    },
+    {
+      "question": "Какая из картинок более красочная?",
+      "gold": "A",
+      "pred": "A.",
+      "correct": true,
+      "category": "image_quality"
+    },
+    {
+      "question": "Какая из изображений более яркое?",
+      "gold": "A",
+      "pred": "B",
+      "correct": false,
+      "category": "image_quality"
+    },
+    {
+      "question": "Какая картинка более красочная?",
+      "gold": "A",
+      "pred": "A",
+      "correct": true,
+      "category": "image_quality"
+    },
+    {
+      "question": "Какая из изображений более яркая?",
+      "gold": "A",
+      "pred": "B",
+      "correct": false,
+      "category": "image_quality"
+    },
+    {
+      "question": "Какое изображение более яркое?",
+      "gold": "B",
+      "pred": "A",
+      "correct": false,
+      "category": "image_quality"
+    },
+    {
+      "question": "Какая картинка более красочная?",
+      "gold": "A",
+      "pred": "A",
+      "correct": true,
+      "category": "image_quality"
+    },
+    {
+      "question": "Какая картинка более яркая?",
+      "gold": "B",
+      "pred": "B",
+      "correct": true,
+      "category": "image_quality"
+    },
+    {
+      "question": "Какое изображение более яркое?",
+      "gold": "B",
+      "pred": "B",
+      "correct": true,
+      "category": "image_quality"
+    },
+    {
+      "question": "Какое изображение более красочное?",
+      "gold": "B",
+      "pred": "B.",
+      "correct": true,
+      "category": "image_quality"
+    },
+    {
+      "question": "Какое изображение более красочное?",
+      "gold": "A",
+      "pred": "A",
+      "correct": true,
+      "category": "image_quality"
+    },
+    {
+      "question": "Какое изображение более красочное?",
+      "gold": "B",
+      "pred": "B",
+      "correct": true,
+      "category": "image_quality"
+    },
+    {
+      "question": "Какая изображение более красочная?",
+      "gold": "A",
+      "pred": "A.",
+      "correct": true,
+      "category": "image_quality"
+    },
+    {
+      "question": "Какая картинка более яркая?",
+      "gold": "A",
+      "pred": "A.",
+      "correct": true,
+      "category": "image_quality"
+    },
+    {
+      "question": "Это место переполнено?",
+      "gold": "B",
+      "pred": "B",
+      "correct": true,
+      "category": "image_scene"
+    },
+    {
+      "question": "Какое изображение более яркое?",
+      "gold": "B",
+      "pred": "B",
+      "correct": true,
+      "category": "image_quality"
+    },
+    {
+      "question": "Какая из картинок более яркая?",
+      "gold": "A",
+      "pred": "A",
+      "correct": true,
+      "category": "image_quality"
+    },
+    {
+      "question": "Какое изображение более яркое?",
+      "gold": "A",
+      "pred": "B",
+      "correct": false,
+      "category": "image_quality"
+    },
+    {
+      "question": "Следующее утверждение о нашей солнечной системе истинно или ложно?\nСамая маленькая планета состоит в основном из камня.",
+      "gold": "B",
+      "pred": "B",
+      "correct": true,
+      "category": "structuralized_imagetext_understanding"
+    },
+    {
+      "question": "Согласно временной шкале, когда люди начали играть в поло?",
+      "gold": "B",
+      "pred": "A",
+      "correct": false,
+      "category": "structuralized_imagetext_understanding"
+    },
+    {
+      "question": "Какое изображение более яркое?",
+      "gold": "B",
+      "pred": "B",
+      "correct": true,
+      "category": "image_quality"
+    },
+    {
+      "question": "Какое изображение более яркое?",
+      "gold": "A",
+      "pred": "A",
+      "correct": true,
+      "category": "image_quality"
+    },
+    {
+      "question": "Каким свойством обладают эти три объекта?",
+      "gold": "B",
+      "pred": "B",
+      "correct": true,
+      "category": "function_reasoning"
+    },
+    {
+      "question": "Судя по таблице, что изобрела Рут Хэндлер?",
+      "gold": "B",
+      "pred": "B",
+      "correct": true,
+      "category": "structuralized_imagetext_understanding"
+    },
+    {
+      "question": "Основываясь на цепочке событий, какое событие происходит раньше в легенде?",
+      "gold": "B",
+      "pred": "B",
+      "correct": true,
+      "category": "structuralized_imagetext_understanding"
+    },
+    {
+      "question": "Какое изображение более яркое?",
+      "gold": "B",
+      "pred": "A",
+      "correct": false,
+      "category": "image_quality"
+    },
+    {
+      "question": "Какой из следующих ископаемых моложе? Выберите наиболее вероятный ответ.",
+      "gold": "B",
+      "pred": "A",
+      "correct": false,
+      "category": "structuralized_imagetext_understanding"
+    },
+    {
+      "question": "Какая черта есть у этой рыжей белки?",
+      "gold": "A",
+      "pred": "A",
+      "correct": true,
+      "category": "attribute_recognition"
+    },
+    {
+      "question": "Чей рот также приспособлен для разрывания мяса?",
+      "gold": "B",
+      "pred": "B",
+      "correct": true,
+      "category": "physical_property_reasoning"
+    },
+    {
+      "question": "Пластик является минералом?",
+      "gold": "B",
+      "pred": "B.",
+      "correct": true,
+      "category": "attribute_recognition"
+    },
+    {
+      "question": "Два магнита расположены так, как показано на рисунке. Будут ли эти магниты притягиваться или отталкиваться?",
+      "gold": "B",
+      "pred": "B. Притягиваться",
+      "correct": true,
+      "category": "physical_property_reasoning"
+    },
+    {
+      "question": "Какое изображение является более ярким?",
+      "gold": "A",
+      "pred": "A.",
+      "correct": true,
+      "category": "image_quality"
+    },
+    {
+      "question": "Является ли самородная медь минералом?",
+      "gold": "B",
+      "pred": "B",
+      "correct": true,
+      "category": "attribute_recognition"
+    },
+    {
+      "question": "Является ли следующее утверждение о нашей солнечной системе правдой или ложью?\nОбъем Марса более чем в три раза больше объема Меркурия.",
+      "gold": "B",
+      "pred": "B",
+      "correct": true,
+      "category": "structuralized_imagetext_understanding"
+    },
+    {
+      "question": "Согласно хронологии, какое событие происходит после того, как Джеймс Маршалл обнаружил золото, и до того, как золото стало труднее найти?",
+      "gold": "A",
+      "pred": "A",
+      "correct": true,
+      "category": "structuralized_imagetext_understanding"
+    },
+    {
+      "question": "Какая картинка более красочная?",
+      "gold": "B",
+      "pred": "B",
+      "correct": true,
+      "category": "image_quality"
+    },
+    {
+      "question": "Два магнита расположены так, как показано на рисунке. Подсказка: Магниты, которые притягиваются, стремятся друг к другу. Магниты, которые отталкиваются, раздвигаются. Будут ли эти магниты притягиваться или отталкиваться?",
+      "gold": "A",
+      "pred": "B",
+      "correct": false,
+      "category": "physical_property_reasoning"
+    },
+    {
+      "question": "Сравните средние кинетические энергии частиц в каждом образце. У какого образца более высокая температура?",
+      "gold": "A",
+      "pred": "C",
+      "correct": false,
+      "category": "physical_property_reasoning"
+    }
+  ]
+}
